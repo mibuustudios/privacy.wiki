@@ -5,7 +5,7 @@ This privacy policy has been compiled to better serve those who are concerned wi
 **Who am I?**
 I am an indie game developer.
 
-What personal information do i collect from the app?
+**What personal information do i collect from the app?**
 In our app, there is no ordering or registering. Our application use cookies to save your score and total score.
 
 
