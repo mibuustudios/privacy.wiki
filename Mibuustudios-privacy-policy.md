@@ -9,10 +9,6 @@ What personal information do i collect from the app?
 In our app, there is no ordering or registering. Our application use cookies to save your score and total score.
 
 
-**Accuracy and updating of the information**
-We will use our best efforts given the technological advancement and resources available to us to make sure that the information is accurate at all times. If such information changes beyond our ability to notice such change, we shall update it at your request.
-
-
 **Further rights**
 Under the applicable provisions, you have the right to ask the restriction of the processing or deletion of your personal data, and to oppose the processing of your data under the conditions set forth by article 21 of the GDPR, especially if the processing is carried out for direct marketing purposes. Also, you have the right to data portability. You will also have the right to file a complaint with the competent supervisory authority.
 
