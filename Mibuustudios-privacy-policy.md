@@ -5,15 +5,8 @@ This privacy policy has been compiled to better serve those who are concerned wi
 **Who am I?**
 I am an indie game developer.
 
-**What personal information do i collect from the app?**
-In our app, there is no ordering or registering. Our application use cookies to save your score and total score.
-
-
-**Do we use 'cookies'?**
-Yes. Cookies are small files that a site or its service provider transfers to your computer's hard drive through your Web browser (if you allow) that enables the site's or service provider's systems to recognize your browser and capture and remember certain information. 
-We use cookies to:
-•	Save your score and total score.
-You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies. You do this through your browser settings.
+**What personal information do we collect from the app?**
+In our app, there is no ordering or registering. Our application collect your score and total score and store them in your drive.
 
 
 **Google**
