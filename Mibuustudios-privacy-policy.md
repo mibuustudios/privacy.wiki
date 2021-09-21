@@ -9,10 +9,6 @@ What personal information do i collect from the app?
 In our app, there is no ordering or registering. Our application use cookies to save your score and total score.
 
 
-**Further rights**
-Under the applicable provisions, you have the right to ask the restriction of the processing or deletion of your personal data, and to oppose the processing of your data under the conditions set forth by article 21 of the GDPR, especially if the processing is carried out for direct marketing purposes. Also, you have the right to data portability. You will also have the right to file a complaint with the competent supervisory authority.
-
-
 **Do we use 'cookies'?**
 Yes. Cookies are small files that a site or its service provider transfers to your computer's hard drive through your Web browser (if you allow) that enables the site's or service provider's systems to recognize your browser and capture and remember certain information. 
 We use cookies to:
